@@ -1,0 +1,59 @@
+<html>
+
+<head>
+    <title>NatyJ Homework 7 Page 3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+    .story-highlight {
+  color: #ef1beb;
+  font-size: 20px;
+}
+#special-note {
+  color: #8522ff;
+  font-size: 18px;
+}
+</style>
+<script>
+  function validate() {
+     var fName = document.getElementById("firstName").value;
+    var email = document.getElementById("email").value;
+    var yesChecked = document.getElementById("yesRadio").checked;
+    if(fName == ""){
+    document.getElementById("firstName").style.backgroundColor = "red";
+    document.getElementById("firstName").focus();
+      window.alert("hey, it's empty!");
+  }
+  if(email == ""){
+document.getElementById("email").style.backgroundColor = "red";
+document.getElementById("email").focus();
+window.alert("hey, it's empty!");
+  }
+  if(yesChecked == false){
+    window.alert("hey, you must accept the mission with Yes!")
+  }
+  window.alert("First Name was " + fName + " and E-mail was " + email);
+}
+  </script>
+</head>
+
+<body>
+  <br>
+    <h1 class="story-highlight"> Natalee Justus Homework 7 Page 3</h1>
+    <br>
+<h2 class="story-highlight"> Contact Us</h2>
+<br>
+First Name: <input type="text" id="firstName"><br>
+Email: <input type="text" id="email"><br>
+<p id="special-note">Do you accept your mission?</p>
+<input type="radio" id="yesRadio" name=mission" value="yes">Yes <br>
+<input type="radio" id="noRadio" name=mission" value="no">No
+<br><br>
+<button id="btnSubmit" onClick="validate();">Submit</button>
+<br><br>
+<p id="special-note">You have now begun</p>
+<a href="Homework7p1_NataleeJustus.html" class="btn btn-warning">To Home!</a>
+<br>
+<a href="Homework7_pg2_NataleeJustus.html" class="btn btn-primary">To the Story!</a>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+    </html>
